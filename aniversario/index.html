@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1 Ano de Nós dois</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/x-icon" href="midia/N.webp">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- THEME TOGGLE (fixed) -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+    <span class="icon" id="themeIcon"><i data-lucide="sun" class="lucide-icon"></i></span>
+    <span id="themeLabel">claro</span>
+  </button>
+
+  <!-- HERO -->
+  <header id="hero">
+
+    <!-- Polaroids flutuantes de fundo -->
+    <div class="hero-polaroids" aria-hidden="true">
+      <div class="hero-polaroid hp-1">
+        <img src="midia/formado.png" alt="foto 1" />
+      </div>
+      <div class="hero-polaroid hp-2">
+        <img src="midia/festa.png" alt="foto 2" />
+      </div>
+      <div class="hero-polaroid hp-3">
+        <img src="midia/minha_casa.png" alt="foto 3" />
+      </div>
+      <div class="hero-polaroid hp-4">
+        <img src="midia/pipoca.png" alt="foto 4" />
+      </div>
+      <div class="hero-polaroid hp-5">
+        <img src="midia/banheiro.png" alt="foto 5" />
+      </div>
+      <div class="hero-polaroid hp-6">
+        <img src="midia/piscina.png" alt="foto 6" />
+      </div>
+    </div>
+
+    <!-- Conteúdo central -->
+    <div class="hero-content" id="heroContent">
+      <p class="hero-eyebrow" id="heroEyebrow"><i data-lucide="sparkles" class="lucide-icon lucide-inline"></i> um ano inteiro <i data-lucide="sparkles" class="lucide-icon lucide-inline"></i></p>
+      <h1 class="hero-title" id="heroNames">Você &amp; Eu</h1>
+      <p class="hero-subtitle">desde aquele dia até hoje e pra sempre</p>
+
+      <div class="hero-date-badge">
+        <i data-lucide="wine" class="lucide-icon lucide-badge-icon"></i>
+        <strong id="heroDate">DD/MM/AAAA</strong>
+        <span class="badge-sep">•</span>
+        <span id="heroDays">365 dias</span>
+      </div>
+
+      <!-- Contador ao vivo -->
+      <div class="countdown-strip" id="countdown">
+        <div class="count-block">
+          <span class="count-num" id="c-anos">1</span>
+          <span class="count-label">anos</span>
+        </div>
+        <div class="count-block">
+          <span class="count-num" id="c-meses">0</span>
+          <span class="count-label">meses</span>
+        </div>
+        <div class="count-block">
+          <span class="count-num" id="c-dias">0</span>
+          <span class="count-label">dias</span>
+        </div>
+        <div class="count-block">
+          <span class="count-num" id="c-horas">00</span>
+          <span class="count-label">horas</span>
+        </div>
+        <div class="count-block">
+          <span class="count-num" id="c-min">00</span>
+          <span class="count-label">min</span>
+        </div>
+        <div class="count-block">
+          <span class="count-num" id="c-seg">00</span>
+          <span class="count-label">seg</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seta scroll -->
+    <a href="#historia" class="scroll-hint" aria-label="Rolar para baixo">
+      <span class="scroll-arrow"></span>
+    </a>
+  </header>
+
+  <!-- NOSSA HISTÓRIA -->
+  <section id="historia">
+    <div class="section-wrap">
+      <div class="section-header">
+        <p class="section-label">nossa história</p>
+        <h2 class="section-title">Cada capítulo<br>que escrevemos juntos</h2>
+        <p class="section-desc">
+          Do primeiro olhar diferente até hoje, quis relembrar alguns momentos importantes
+        </p>
+      </div>
+
+      <!-- Timeline preenchida via JS (data.js → HISTORIA) -->
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- SPOTIFY -->
+  <section id="spotify">
+    <div class="section-wrap section-center">
+      <div class="section-header section-header--center">
+        <p class="section-label">as músicas que são nossas</p>
+        <h2 class="section-title">A playlist<br>que fiz pra você</h2>
+        <p class="section-desc">
+          Cada música foi escolhida a dedo, até a ordem foi revista, porque elas falam
+          o que às vezes as palavras não conseguem. (Versão melhorada do meu presente de declaração)
+        </p>
+      </div>
+
+      <div class="spotify-frame-wrap">
+        <div class="spotify-frame">
+          <iframe
+            id="spotifyEmbed"
+            style="border-radius:12px"
+            src="https://open.spotify.com/embed/playlist/2pQ3zlg5yxFiTHjn5qaUKR?utm_source=generator&theme=0"
+            width="100%"
+            height="420"
+            frameBorder="0"
+            allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA DE PRESENTES -->
+  <section id="presentes">
+    <div class="section-wrap">
+      <div class="section-header">
+        <p class="section-label">momentos guardados</p>
+        <h2 class="section-title">Nossos presentinhos</h2>
+        <p class="section-desc">
+          Cada presente trás uma memoria diferente e bacanuda, clica neles, pra mais informações de cada um catalogado
+        </p>
+      </div>
+
+      <!-- Grid preenchido via JS (data.js → PRESENTES) -->
+      <div class="gifts-grid" id="giftsGrid"></div>
+    </div>
+  </section>
+
+  <!-- GOSTOS -->
+  <section id="gostos">
+    <div class="section-wrap">
+      <div class="section-header">
+        <p class="section-label">o que a gente ama</p>
+        <h2 class="section-title">Nossos gostos</h2>
+        <p class="section-desc">
+          Somos bem diferentes, mas nos completamos
+        </p>
+      </div>
+
+      <div class="gostos-grid">
+
+        <!-- Nicole -->
+        <div class="gostos-card gostos-nicole">
+          <div class="gostos-card-header">
+            <p class="gostos-card-name">Nicole</p>
+            <p class="gostos-card-sub">gostos</p>
+          </div>
+          <ul class="gostos-list">
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="tv-2" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">desenho favorito</p>
+                <p class="gostos-item-value">Gravity Falls</p>
+              </div>
+            </li>
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="palette" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">cor favorita</p>
+                <p class="gostos-item-value">Vermelho</p>
+              </div>
+            </li>
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="play-circle" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">anime favorito</p>
+                <p class="gostos-item-value">Death Note</p>
+              </div>
+            </li>
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="music" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">cantor/banda favorito</p>
+                <p class="gostos-item-value">Melanie Martinez</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Luis -->
+        <div class="gostos-card gostos-luis">
+          <div class="gostos-card-header">
+            <p class="gostos-card-name">Luis</p>
+            <p class="gostos-card-sub">gostos</p>
+          </div>
+          <ul class="gostos-list">
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="tv-2" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">desenho favorito</p>
+                <p class="gostos-item-value">Apenas um show</p>
+              </div>
+            </li>
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="palette" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">cor favorita</p>
+                <p class="gostos-item-value">Roxo</p>
+              </div>
+            </li>
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="play-circle" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">anime favorito</p>
+                <p class="gostos-item-value">Wonder Egg Priority</p>
+              </div>
+            </li>
+            <li class="gostos-item">
+              <div class="gostos-item-icon"><i data-lucide="music" class="lucide-icon"></i></div>
+              <div class="gostos-item-info">
+                <p class="gostos-item-label">cantor/banda favorito</p>
+                <p class="gostos-item-value">Linkin Park</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTA -->
+  <section id="carta">
+    <div class="section-wrap section-center">
+      <div class="section-header section-header--center">
+        <p class="section-label">de mim pra você</p>
+        <h2 class="section-title">Não sou muito bom com textões, mas aqui vai...</h2>
+      </div>
+
+      <div class="letter-wrap">
+        <!--      CARTA        -->
+        <p class="letter-text" id="letterText">
+        Oi, esse site era pra ser bem melhor e era pra ser um presente mais futuro, porém o presente de um ano não deu certo, pois era muito complexo TwT. Enfim eu realmente fico muito muito muito feliz de ter passado 1 ano namorando com você, além de 3 anos como amigos. Muito obrigado por todos momentos, todos presentes e sorrisos que tivémos lado á lado, eu sempre lembrar e catalogar tudinho, lembro de quando nos conhecemos com você perguntando se eu era o Soka, lembro de quando te dei o Milka de aniversário na semana de recuperação, lembro que ganhei o bolinho do Enxuto de aniversário surpresa e você fez até questão de chamar meus amigos de fora do COTIL (a festa era pra ser surpresa, mas eu descobri, só não esperava todos aqueles amigos até de fora do COTIL), lembro de jogar UNO com o nosso grupinho e roubar com você, lembro de assistir Divertidamente com nosso grupinho no seu aniversário e te dar o Bonie, lembro de jogar as férias de julho inteirinha em call com você, platinando jogos, conversando e até cuidando dos peixes juntos (melhor Julho de todos), lembro do meu aniversário que você queria fazer um bolo de cenoura com chocolate pra mim  junto com o grupinho depois de descobrir que era o meu bolo favorito (era pra ser surpresa também, mas acabei descobrindo e fiz o bolo junto com o grupo), lembro da FECITEC quando rolou nosso primeiro climinha romântico, lembro de me decalrar e te dar a minha primeira cartinha, além da playlist "Tonha" e do BIS que você recusou, pois tava de dieta, lembro de como foi ficar sem você quando aconteceu todo nosso rolo (várias queixas de você), lembro de como foi te ver voltando das férias depois de ter lascado meu braço no pior momento da minha vida, lembro de como foi voltar a falar com você aos poucos, lembro de como me senti quando você começou a puxar assunto comigo de novo, lembro como nos entrosamos de novo e como você me pediu em namoro, lembro de como fomos bem aos poucos, com vergonha, meio escondidos, mas ao mesmo tempo muito grudentos, lembro de como foi seu aniversário com nós dois fingindo que não namorávamos quando te dei o livro do Gravity Falls, lembro de como foi no meu aniversário que pela primeira vez em 3 anos você conseguiu fazer uma festa surpresa de verdade fingindo que eu ia escolher uma roupa com você no shopping e aí quando fomos pra sua casa tava todo mundo lá, lembro como foi passar minha festa de 18 anos com você do meu lado, lembro como foi estudar juntos pras provas, lembro como foi ver Cavaleiros do Zodíaco juntos, lembro como foi trabalhar na Sistem Protection juntos, lembro como foi viajar pra casa da sua vózinha e depois pra praia e acabar pegando virose, lembro como foi ir pra Guararapes (não foi tão bom, credo kljlkjk), mas foi muito legal ver filmes de terror juntos por um tempão, lembro como foi começar a vender brownies juntos, lembro como foi quando eu achei um "talvez" emprego na sua área pra você, lembro como foi tudo, até os dias mais comuns, dias onde tava eu e você só deitados juntos, estudando, conversando, assistindo, escutando música, aprendendo, fazendo um jogo, jogando, comendo, correndo, brincando, beijando ou simplesmente se olhando. <br><br>
+        Enfim, eu só disse isso tudo pra poder te demonstrar como por mais simples, por mais rápido e doido que as coisas tenham sido, por mais difícil que pareça as vezes, por mais complicado que eu seja, eu te amo muito, amo reparar em você, amo poder ser uma das pessoas que mais te faz bem, pois sei que você merece tudo isso e muito mais, amo poder ter a oportunidade de te fazer crescer, te fazer ser feliz e partilhar todo esse caminhos juntos. Quero que seja com você, quero que tudo funcione, quero que nós dois possamos nos ajudar, você com seus sonhos, indeguranças, gostos e vontades peculiares e eu com minhas ideias doidas, mudanças repentinas e ansiedade descontrolada. Preciso que, independentemente de tudo, nós dois sejamos sempre sinceros e resolvamos qualquer obstáculo de mãos dadas.<br><br>
+        Serei a minha melhor versão pra que todo esse "rolo" dê certo minha Anjinha, Amor, Gatinha,Tonha, NinicaPlay7, Nicole, Nick.  <br>TE AMO DEMAIS E PROMETO DAR MEU MÁXIMO POR NÓS
+        </p>
+        <p class="letter-sign" id="letterSign">Beijãooo, Lipe ❤</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <p class="footer-hearts">
+      <i data-lucide="wine" class="lucide-icon lucide-footer"></i>
+      <i data-lucide="heart" class="lucide-icon lucide-footer lucide-heart-anim"></i>
+      <i data-lucide="wine" class="lucide-icon lucide-footer"></i>
+    </p>
+    <p class="footer-names" id="footerNames"></p>
+    <p class="footer-note">
+      feito com amor infinito
+      <span class="footer-dot">•</span>
+      <span id="footerYear"></span>
+    </p>
+  </footer>
+
+  <!-- MODAL — detalhe do presente -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-box" id="modalBox">
+
+      <div class="modal-header">
+        <div class="modal-polaroid-big">
+          <div class="modal-ph" id="modalEmoji"><i data-lucide="gift" class="lucide-icon lucide-modal-icon"></i></div>
+        </div>
+        <div class="modal-header-text">
+          <p class="modal-gift-tag" id="modalTag">presente</p>
+          <h3 class="modal-gift-title" id="modalTitle">Título</h3>
+          <p class="modal-gift-by"   id="modalBy">de alguém pra alguém</p>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Fechar"><i data-lucide="x" class="lucide-icon"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-desc" id="modalDesc">Descrição…</p>
+        <div class="modal-meta" id="modalMeta"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bibliotecas -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script src="script.js"></script>
+  <script>
+    // Inicializa ícones Lucide após o DOM estar pronto
+    document.addEventListener("DOMContentLoaded", () => {
+      if (typeof lucide !== "undefined") lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
